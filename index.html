@@ -3,9 +3,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Export model: connection apparatus (HS 853690)</title>
 <style>
-:root{--bg:#f3f5f9;--fg:#0f1c2e;--mut:#5d6b7c;--card:#fff;--line:#e1e6ee;--acc:#2347e0;--ok:#0f8a6a;--bad:#d9480f;--hi:#e8edff;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1520;--fg:#e8eef6;--mut:#9aa9bb;--card:#152131;--line:#26364a;--acc:#7f9bff;--ok:#3fd0a8;--bad:#ff9b6b;--hi:#1b2a4d}}
-:root[data-theme="dark"]{--bg:#0d1520;--fg:#e8eef6;--mut:#9aa9bb;--card:#152131;--line:#26364a;--acc:#7f9bff;--ok:#3fd0a8;--bad:#ff9b6b;--hi:#1b2a4d}
+:root{--bg:#f1f2f4;--fg:#1e2329;--mut:#59616b;--card:#fff;--line:#d3d7dc;--acc:#f2b300;--ok:#1b7f4b;--bad:#c62828;--hi:#fff1bf;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14181d;--fg:#eceff3;--mut:#9aa4af;--card:#1e242b;--line:#2f3841;--acc:#f2b300;--ok:#3fd0a8;--bad:#ff8a80;--hi:#3a3015}}
+:root[data-theme="dark"]{--bg:#14181d;--fg:#eceff3;--mut:#9aa4af;--card:#1e242b;--line:#2f3841;--acc:#f2b300;--ok:#3fd0a8;--bad:#ff8a80;--hi:#3a3015}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 8px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -14,23 +14,23 @@ main{max-width:1040px;margin:0 auto;padding:28px 20px 80px}
 h1,h2,.big{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:-.01em}
 h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:6px 0 10px}
 h2{font-size:26px;margin:0 0 18px;display:flex;align-items:center;gap:12px}
-h2 i{font:700 15px system-ui;font-style:normal;background:var(--acc);color:var(--bg);border-radius:50%;width:30px;height:30px;display:grid;place-items:center}
+h2 i{font:700 15px system-ui;font-style:normal;background:var(--acc);color:#1e2329;border-radius:50%;width:30px;height:30px;display:grid;place-items:center}
 .m{color:var(--mut);font-size:14px;margin:0}.lead{font-size:18px;color:var(--mut);margin:0 0 28px;max-width:640px}
 section{margin:64px 0}
 .sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .st,.sum>div{background:var(--card);border-radius:14px;padding:18px 20px}
-.sum>div:first-child{background:var(--acc);color:var(--bg)}
+.sum>div{border-top:4px solid var(--acc)}.sum>div:first-child{background:var(--acc);color:#1e2329}
 .sum>div:first-child small{color:inherit;opacity:.85}
 .st small,.sum small{display:block;color:var(--mut);font-size:13px}
 .big{display:block;font-size:30px;line-height:1.2;margin-top:4px}
 .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
-.chip{background:var(--hi);color:var(--acc);border-radius:99px;padding:4px 14px;font-size:14px;font-weight:600}
+.chip{background:var(--hi);color:var(--fg);border-radius:99px;padding:4px 14px;font-size:14px;font-weight:600}
 .w{overflow-x:auto;background:var(--card);border-radius:14px;padding:8px 14px}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{padding:12px 8px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}
 th:first-child,td:first-child{text-align:left}th{color:var(--mut);font-weight:500}
-tr:last-child td{border:0}tr.top td{font-weight:700}tr.top td:first-child{color:var(--acc)}tr.out{opacity:.4}
+tr:last-child td{border:0}tr.top td{font-weight:700}tr.out{opacity:.4}
 .bar{display:inline-block;width:90px;height:8px;background:var(--line);border-radius:4px;vertical-align:middle;margin-right:8px;overflow:hidden}
 .bar i{display:block;height:100%;background:var(--acc)}
 .two{display:grid;grid-template-columns:1fr;gap:20px}
@@ -41,7 +41,7 @@ input[type=number]{width:100%;font:600 17px system-ui;padding:9px 10px;margin-to
 input[type=range]{width:100%;accent-color:var(--acc)}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
 button{font:inherit;font-size:14px;padding:7px 16px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:99px;cursor:pointer}
-button:hover{border-color:var(--acc);color:var(--acc)}
+button:hover{border-color:var(--acc);background:var(--hi)}
 button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--acc)}
 .res{background:var(--card);border-radius:14px;padding:24px}
 .res .big{font-size:44px}.neg{color:var(--bad)}.pos{color:var(--ok)}
@@ -50,8 +50,8 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid
 @media(min-width:700px){.r{grid-template-columns:300px 1fr 90px;align-items:center}}
 .r:last-child{border:0}.r b{text-align:right}
 .tr{height:10px;background:var(--line);border-radius:5px;overflow:hidden}.tr i{display:block;height:100%;border-radius:5px;background:var(--ok)}.tr i.n{background:var(--bad)}
-details{margin-top:14px;color:var(--mut);font-size:14px}summary{cursor:pointer;color:var(--acc)}
-footer{color:var(--mut);font-size:13px}
+details{margin-top:14px;color:var(--mut);font-size:14px}summary{cursor:pointer;color:var(--fg);text-decoration:underline}
+.stk{display:inline-flex;width:170px;height:12px;border-radius:6px;overflow:hidden;background:var(--line);vertical-align:middle;margin-right:8px}.stk i{display:block;height:100%}.lg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:13px;color:var(--mut)}.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}.ch{padding:16px}.ch svg{width:100%;height:auto;display:block}.ch .m{margin-bottom:8px}.es{display:grid;grid-template-columns:80px 1fr 40px;gap:6px 10px;align-items:center;margin-top:18px;font-size:14px}.es div{height:12px;background:var(--line);border-radius:6px;overflow:hidden}.es i{display:block;height:100%;border-radius:6px}footer{color:var(--mut);font-size:13px}
 </style></head><body><main>
 <header><p class="m">Export model · HS 853690</p><h1 id="head"></h1>
 <p class="lead">Terminals, connectors and junction boxes up to 1,000 V, made in India. Change any number below and the whole plan moves.</p>
@@ -62,18 +62,18 @@ footer{color:var(--mut);font-size:13px}
 <div class="chips"><span class="chip">HS 853690</span><span class="chip">Terminals</span><span class="chip">Connectors</span><span class="chip">Junction boxes</span></div></section>
 
 <section><h2><i>2</i>India’s edge</h2><div class="g" id="edge"></div>
-<div class="chips" id="riv"></div></section>
+<div id="riv" style="margin-top:8px"></div></section>
 
 <section><h2><i>3</i>Where to sell first</h2>
 <p class="m">Drag the weights to see which market wins.</p>
 <div class="g" id="wts" style="margin-top:14px"></div><div class="pills" id="pre"></div>
-<div class="w"><table id="sc"></table></div>
+<div class="w"><table id="sc"></table></div><div class="lg" id="lg"></div>
 <p class="m" id="short" style="margin-top:12px"></p>
 <label style="margin-top:10px"><input type="checkbox" id="ex" checked> Skip markets whose imports are falling</label>
 <details><summary>How the scores work</summary><p>Each column scores 1 to 5. Value $m: below 500, 500, 1,000, 2,500, 5,000. Growth %/yr: below 1, 1, 4, 7, 10. Unit value $/kg: below 15, 15, 30, 45, 60 (3 if missing). India’s share %: below 1, 1, 2, 3.5, 5. Access is the tariff score minus 1 for old data or known extra duties.</p></details></section>
 
 <section><h2><i>4</i>How much, and does it pay?</h2>
-<div class="two"><div class="in" id="inp"></div><div class="res" id="res"></div></div></section>
+<div class="two"><div class="in" id="inp"></div><div class="res" id="res"></div></div><div class="g" style="margin-top:20px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))"><div class="w ch" id="be"></div><div class="w ch" id="ub"></div></div></section>
 
 <section><h2><i>5</i>What if things go wrong?</h2><div class="w" id="str"></div></section>
 
@@ -96,6 +96,7 @@ const IN=[["cap","Units a week",100000,1000],["wk","Weeks of supply",48,1],["ut"
 $("wts").innerHTML=L.map((n,i)=>`<label>${n} <b id="wv${i}"></b><input type="range" id="w${i}" min="0" max="60" value="${P.Balanced[i]}"></label>`).join("");
 $("pre").innerHTML=Object.keys(P).map(k=>`<button data-p="${k}">${k}</button>`).join("");
 $("inp").innerHTML=IN.map(a=>`<label>${a[1]}<input type="number" id="${a[0]}" value="${a[2]}" step="${a[3]}" min="0"></label>`).join("");
+const C=["#f2b300","#3d5a80","#2a9d8f","#e76f51","#8d99aa"];$("lg").innerHTML=L.map((n,i)=>`<span><i style="background:${C[i]}"></i>${n}</span>`).join("");
 const g=i=>+$(i).value||0;
 function run(o){const u=o.cap*o.wk*o.ut/100,cm=o.pr-o.vc;return{u,rev:u*o.pr,cm,pf:u*cm-o.fx,be:cm>0?o.fx/cm:Infinity}}
 function render(){
@@ -104,11 +105,15 @@ w.forEach((x,i)=>$("wv"+i).textContent=Math.round(x/tw*100)+"%");
 const rows=M.map(m=>{const s=[R[0](m[1]),R[1](m[2]),R[2](m[3]),R[3](m[4]),R[4](m[5])];return{m,s,t:s.reduce((a,x,i)=>a+x*w[i],0)/tw,out:$("ex").checked&&m[2]<0}});
 const rk=rows.filter(r=>!r.out).sort((a,b)=>b.t-a.t);rk.forEach((r,i)=>r.k=i+1);
 const mk=rk[0].m;
-$("sc").innerHTML="<tr><th>Market</th><th>Imports $m</th><th>Growth</th><th>India’s share</th><th>Score</th><th>Rank</th></tr>"+rows.map(r=>`<tr class="${r.out?"out":r.k==1?"top":""}"><td>${r.m[0]}</td><td>${f(r.m[1])}</td><td>${r.m[2]}%</td><td>${r.m[4]}%</td><td><span class="bar"><i style="width:${r.t/5*100}%"></i></span>${r.t.toFixed(1)}</td><td>${r.out?"out":r.k}</td></tr>`).join("");
+$("sc").innerHTML="<tr><th>Market</th><th>Imports $m</th><th>Growth</th><th>India’s share</th><th>Score</th><th>Rank</th></tr>"+rows.map(r=>`<tr class="${r.out?"out":r.k==1?"top":""}"><td>${r.m[0]}</td><td>${f(r.m[1])}</td><td>${r.m[2]}%</td><td>${r.m[4]}%</td><td><span class="stk">${r.s.map((x,i)=>`<i style="width:${x*w[i]/tw/5*100}%;background:${C[i]}"></i>`).join("")}</span>${r.t.toFixed(1)}</td><td>${r.out?"out":r.k}</td></tr>`).join("");
 $("short").textContent="Top 5: "+rk.slice(0,5).map(r=>r.m[0]).join(", ")+". Chosen market: "+mk[0]+".";
 const o={};IN.forEach(a=>o[a[0]]=g(a[0]));
 const b=run(o),vw=o.vc*(1+.59*.2),td=mk[1]*1e6*o.rs/100,ratio=td?b.rev/td:0,okc=ratio>.75&&ratio<1.25;
 $("res").innerHTML=`<small class="m">Year-1 profit</small><span class="big ${b.pf<0?"neg":"pos"}">${$$(b.pf)}</span><p>Revenue ${$$(b.rev)} from ${f(b.u)} units.</p><p>Break-even at ${isFinite(b.be)?f(b.be)+" units ("+f(b.be/b.u*100)+"% of sales)":"never"}.</p><p>Market check: ${$$(td)} top-down vs ${$$(b.rev)} bottom-up, <b class="${okc?"pos":"neg"}">${okc?"consistent":"revisit"}</b>.</p>`;
+const mU=Math.max(b.u*1.25,1),X=u=>40+u/mU*340,yM=Math.max(o.pr*mU,o.fx+o.vc*mU,1),Y=v=>170-v/yM*150;
+$("be").innerHTML=`<p class="m">Break-even: where revenue crosses total cost</p><svg viewBox="0 0 400 200" role="img" aria-label="Break-even chart"><line x1="40" y1="170" x2="380" y2="170" stroke="var(--line)"/><line x1="40" y1="20" x2="40" y2="170" stroke="var(--line)"/><polyline fill="none" stroke="var(--ok)" stroke-width="3" points="${X(0)},${Y(0)} ${X(mU)},${Y(o.pr*mU)}"/><polyline fill="none" stroke="var(--bad)" stroke-width="3" points="${X(0)},${Y(o.fx)} ${X(mU)},${Y(o.fx+o.vc*mU)}"/><line x1="${X(b.u)}" y1="20" x2="${X(b.u)}" y2="170" stroke="var(--mut)" stroke-dasharray="4 4"/>${isFinite(b.be)&&b.be<=mU?`<circle cx="${X(b.be)}" cy="${Y(o.pr*b.be)}" r="6" fill="#f2b300" stroke="var(--fg)" stroke-width="2"/>`:""}<g style="fill:var(--mut);font-size:11px"><text x="44" y="16">Revenue (green), total cost (red)</text><text x="${Math.min(X(b.u)+4,300)}" y="34">planned sales</text><text x="40" y="188">0</text><text x="300" y="188">${f(mU)} units</text></g></svg>`;
+const pt=[["Materials",.26],["Labour",.06],["Packing",.03],["Freight",.05],["Quality",.04]],kk=o.vc/.44,mg=o.pr-o.vc,PC=["#3d5a80","#2a9d8f","#8d99aa","#e76f51","#5d6b7c"];
+$("ub").innerHTML=o.pr>0?`<p class="m">Where each $${o.pr.toFixed(2)} unit goes</p><div class="stk" style="width:100%;height:34px;border-radius:8px">${pt.map((x,i)=>`<i style="width:${x[1]*kk/o.pr*100}%;background:${PC[i]}"></i>`).join("")}<i style="width:${Math.max(mg,0)/o.pr*100}%;background:${mg<0?"var(--bad)":"var(--ok)"}"></i></div><div class="lg">${pt.map((x,i)=>`<span><i style="background:${PC[i]}"></i>${x[0]} $${(x[1]*kk).toFixed(2)}</span>`).join("")}<span><i style="background:${mg<0?"var(--bad)":"var(--ok)"}"></i>Margin $${mg.toFixed(2)}</span></div>`:"";
 const S=[["Base case",{}],["US extra duty: absorb 12.5% of price",{pr:o.pr*.875}],["Materials cost +20%",{vc:vw}],["Price war: price −10%",{pr:o.pr*.9}],["Demand falls 30%",{ut:o.ut*.7}],["Certification delay: 12 weeks lost",{wk:Math.max(o.wk-12,0)}],["Worst case: price −10%, materials +20%, volume −20%",{pr:o.pr*.9,vc:vw,ut:o.ut*.8}]];
 const sr=S.map(s=>[s[0],run(Object.assign({},o,s[1]))]),wc=sr[6][1],mx=Math.max(...sr.map(s=>Math.abs(s[1].pf)),1);
 $("str").innerHTML=sr.map(s=>`<div class="r"><span>${s[0]}</span><div class="tr"><i class="${s[1].pf<0?"n":""}" style="width:${Math.abs(s[1].pf)/mx*100}%"></i></div><b class="${s[1].pf<0?"neg":""}">${$$(s[1].pf)}</b></div>`).join("");
@@ -117,7 +122,7 @@ $("sum").innerHTML=[["Chosen market",mk[0]],["Units sold",f(b.u)],["Revenue",$$(
 }
 const E={iw:644021,ww:52982652,it:446551641,wt:25470867151},rca=(E.iw/E.it)/(E.ww/E.wt);
 $("edge").innerHTML=`<div class="st"><small>India’s exports</small><span class="big">$${f(E.iw/1e3)} m</span><p class="m">1.22% of the world, 18th place</p></div><div class="st"><small>RCA</small><span class="big ${rca<1?"neg":"pos"}">${rca.toFixed(2)}</span><p class="m">${rca<1?"No edge yet":"Edge"}</p></div><div class="st"><small>Growth a year</small><span class="big pos">+13%</span><p class="m">World: +3%</p></div><div class="st"><small>Price vs world</small><span class="big">−29%</span><p class="m">About $31 vs $44 a kg</p></div>`;
-$("riv").innerHTML='<span class="m" style="align-self:center">Top 3 rivals by similarity:</span><span class="chip">USA 73</span><span class="chip">Germany 62</span><span class="chip">China 58</span>';
+$("riv").innerHTML='<p class="m" style="width:100%">Export similarity with India (top 3 are the main rivals)</p><div class="es">'+[["USA",73.2],["Germany",61.7],["China",58.1],["Korea",56.6],["Japan",52.7],["Mexico",48.1]].map((x,i)=>`<span>${x[0]}</span><div><i style="width:${x[1]}%;background:${i<3?"#f2b300":"#8d99aa"}"></i></div><b>${x[1]}</b>`).join("")+"</div>";
 document.addEventListener("input",render);
 document.addEventListener("click",e=>{const k=e.target.dataset&&e.target.dataset.p;if(k){P[k].forEach((v,i)=>$("w"+i).value=v);render()}});
 render();
